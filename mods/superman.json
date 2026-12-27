@@ -269,6 +269,35 @@
       "changelog": {
         "en": "## Changed\r\n- The download comes with the newest VISE (1.1.0), and INSTALL.cmd updates an older one. Some virus scanners warn about VISE's own files. The one in the download is the official one from its GitHub page, unchanged.\r\n- There is a second download without VISE, for those who already have it or want to get it themselves.\r\n- The files of 1.2.11 were replaced on 27 December 2026. The mod itself is the same, only VISE is different.\r\n\r\n# From v1.2.10\r\n\r\n## Fixed\r\n- A second target mark could sit beside him over open water, with nothing there to aim at. It was on the unseen boat the mod uses to make his water trail. The lock-on and the punches no longer pick that boat either.\r\n\r\n# From v1"
       }
+    },
+    {
+      "version": "1.2.12",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.12/SuperGTA-v1.2.12-by-DannyMZ.zip",
+        "sha256": "2e92618259c03e79cf53709f5a3bbe926953f694fa03eb77e4d1ff5cb578d6bd",
+        "size": 31137254
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "## Fixed\r\n- Heat vision: at sunset and sunrise the laser turned dull and purple, and indoors by day it looked dull too. It now stays white-hot and red at every time of day.\r\n\r\n# From v1.2.11\r\n\r\n## Changed\r\n- The download comes with the newest VISE (1.1.0), and INSTALL.cmd updates an older one. Some virus scanners warn about VISE's own files. The one in the download is the official one from its GitHub page, unchanged.\r\n- There is a second download without VISE, for those who already have it or want to get it themselves.\r\n- The files of 1.2.11 were replaced on 27 December 2026. The mod itself is the same, only VISE is different.\r\n\r\n# From v1.2.10\r\n\r\n## Fixed\r\n- A second target mark could sit b"
+      }
     }
   ]
 }
